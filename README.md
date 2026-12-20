@@ -7,7 +7,7 @@
 📍 São José dos Campos/SP, Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos_Daniel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-daniel-de-andrade-almeida/)
-[![Site pessoal](https://img.shields.io/badge/Site_pessoal-c.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://carlos-daniel-08012.github.io/)
+[![Site pessoal](https://img.shields.io/badge/Site_pessoal-abrir_site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://carlos-daniel-08012.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-carlos--daniel--08012-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlos-daniel-08012)
 
 </div>
