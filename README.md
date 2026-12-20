@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/carlos-daniel-08012.png?size=400" width="170" alt="Foto de Carlos Daniel de Andrade Almeida">
+
 # Olá, eu sou Carlos Daniel de Andrade Almeida 👋
 
 ### Suporte Técnico N1/N2 | PCD | Analista de TI Jr.
